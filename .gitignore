@@ -1,0 +1,7 @@
+# The kit is a build tool, not part of the entry — never commit it.
+kit/
+# Build output and bundles (Muse creates the transcript bundle at submit).
+out/
+*.tar.gz
+# Local test scaffolding.
+node_modules/
